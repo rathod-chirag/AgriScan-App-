@@ -1,0 +1,7 @@
+{
+  "name": "AgriScan: AI Crop Pathologist",
+  "description": "Expert plant disease diagnosis using AI. Upload leaf images for instant analysis, severity estimation, and treatment recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
